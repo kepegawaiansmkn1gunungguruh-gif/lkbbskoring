@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Penilaian LKBB Digital",
+  "description": "Sistem penilaian digital Lomba Ketangkasan Baris Berbaris (LKBB) terintegrasi dengan rekap otomatis, stopwatch timer, multi-juri, serta ekspor Excel (.xlsx) dan PDF berdasarkan format LKBB Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
